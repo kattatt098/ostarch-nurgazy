@@ -1,0 +1,141 @@
+===== #01 ===== 
+C:\Users\лалала\lab07
+===== #02 ===== 
+WIN-6JF7JAHIJFV
+win-6jf7jahijfv\лалала
+===== #03 ===== 
+Подпапка или файл C:\dojo\logs\old уже существует.
+Ошибка во время обработки: C:\dojo\logs\old.
+Подпапка или файл C:\dojo\backup уже существует.
+Ошибка во время обработки: C:\dojo\backup.
+===== #04 ===== 
+dojo started
+15:17:22,82
+===== #05 ===== 
+C:\Windows\System32\PING.EXE
+===== #07 ===== 
+
+---------- C:\DOJO\PROCS.TXT: 153
+===== #08 ===== 
+Notepad.exe                   8228 Console                    1   139 152 КБ
+Notepad.exe                   6288 Console                    1    21 252 КБ
+Успешно: Процесс, с идентификатором 8228, успешно завершен.
+Ошибка: Не удается найти процесс "6288".
+===== #09 ===== 
+ERROR disk quota exceeded for user1 
+ERROR disk quota exceeded for user2 
+ERROR disk quota exceeded for user3 
+ERROR disk quota exceeded for user4 
+ERROR disk quota exceeded for user5 
+ERROR disk quota exceeded for user6 
+ERROR disk quota exceeded for user7 
+===== #10 ===== 
+11
+===== #11 ===== 
+Скопировано файлов:         1.
+ Том в устройстве C не имеет метки.
+ Серийный номер тома: CC5A-9F61
+
+ Содержимое папки C:\dojo\logs
+
+26.11.2026  11:20             1 071 app.log
+               1 файлов          1 071 байт
+
+ Содержимое папки C:\dojo\backup
+
+26.11.2026  11:20             1 071 app.log
+               1 файлов          1 071 байт
+               0 папок  37 002 973 184 байт свободно
+===== #12 ===== 
+Файл не найден
+===== #14 ===== 
+1:INFO user1 login ok 
+10:INFO user10 login ok 
+11:INFO user11 login ok 
+12:INFO user12 login ok 
+13:INFO user13 login ok 
+14:INFO user14 login ok 
+15:INFO user15 login ok 
+16:INFO user16 login ok 
+17:INFO user17 login ok 
+18:INFO user18 login ok 
+19:INFO user19 login ok 
+31:ERROR disk quota exceeded for user1 
+38:WARN slow response for user1 
+===== #15 ===== 
+95 aidos
+88 dana
+79 timur
+72 zarina
+61 bekzat
+===== #16 ===== 
+
+Имя образа                     PID Имя сессии          № сеанса       Память
+========================= ======== ================ =========== ============
+dwm.exe                       1056 Console                    1   124 788 КБ
+Memory Compression            1956 Services                   0   153 884 КБ
+svchost.exe                   3216 Services                   0    52 044 КБ
+MsMpEng.exe                   3512 Services                   0   233 400 КБ
+sihost.exe                    4876 Console                    1    55 772 КБ
+explorer.exe                  4568 Console                    1   262 892 КБ
+SearchHost.exe                5796 Console                    1   125 480 КБ
+Widgets.exe                   5804 Console                    1    71 944 КБ
+StartMenuExperienceHost.e     5824 Console                    1   154 012 КБ
+RuntimeBroker.exe             5924 Console                    1    65 424 КБ
+msedgewebview2.exe            6304 Console                    1   119 700 КБ
+msedgewebview2.exe            7288 Console                    1   120 152 КБ
+OneDrive.exe                  8488 Console                    1    76 160 КБ
+msedge.exe                    8940 Console                    1   213 288 КБ
+msedge.exe                    9172 Console                    1    52 444 КБ
+msedge.exe                    9180 Console                    1    54 720 КБ
+msedge.exe                   10080 Console                    1   508 348 КБ
+ShellExperienceHost.exe      10036 Console                    1    78 544 КБ
+backgroundTaskHost.exe        5752 Console                    1    73 728 КБ
+msedge.exe                    3332 Console                    1    73 572 КБ
+WindowsTerminal.exe            772 Console                    1    95 740 КБ
+===== #17 ===== 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       416
+  TCP    [::]:135               [::]:0                 LISTENING       416
+
+Имя образа                     PID Имя сессии          № сеанса       Память
+========================= ======== ================ =========== ============
+svchost.exe                    416 Services                   0    17 992 КБ
+
+Имя образа                     PID Имя сессии          № сеанса       Память
+========================= ======== ================ =========== ============
+svchost.exe                    416 Services                   0    18 028 КБ
+===== #18 ===== 
+
+Обмен пакетами с dojo.test [127.0.0.1] с 32 байтами данных:
+Ответ от 127.0.0.1: число байт=32 время<1мс TTL=128
+
+Статистика Ping для 127.0.0.1:
+    Пакетов: отправлено = 1, получено = 1, потеряно = 0
+    (0% потерь)
+Приблизительное время приема-передачи в мс:
+    Минимальное = 0мсек, Максимальное = 0 мсек, Среднее = 0 мсек
+Скопировано файлов:         1.
+При проверке связи не удалось обнаружить узел dojo.test.
+Проверьте имя узла и повторите попытку.
+===== #19 ===== 
+C:\dojo\errors.txt 16 
+C:\dojo\notes.txt 27 
+C:\dojo\procs.txt 11858 
+C:\dojo\robocopy.log 4601 
+C:\dojo\scores.txt 51 
+C:\dojo\backup\app.log 1071 
+C:\dojo\backup\logs\app.log 1071 
+C:\dojo\logs\app.log 1071 
+===== #20 ===== 
+run 1 exit 1 
+run 2 after adding new.txt exit 1 
+run 3 after deleting new.txt exit 2 
+run 4 nothing changed exit 0 
+===== #06 =====  
+   IPv4-адрес. . . . . . . . . . . . : 192.168.73.3(Основной) 
+   Основной шлюз. . . . . . . . . : fe80::740e:a4ff:fe4a:9a64%6
+                                       192.168.73.1
+   DNS-серверы. . . . . . . . . . . : fe80::740e:a4ff:fe4a:9a64%6
+                                       192.168.73.1
+===== #13 =====  
+gateway OK
