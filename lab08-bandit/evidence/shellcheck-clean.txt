@@ -1,2 +1,0 @@
-No issues detected!
-exit code: 0
