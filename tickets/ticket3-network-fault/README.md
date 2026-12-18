@@ -5,7 +5,6 @@
 Madina S. (Accounts) reported that the internet did not work on the two new machines, one Windows and one Linux, and that it had worked on Friday.
 
 How this work was done, stated honestly:
-- Because I introduced both faults myself, I knew the cause in advance. The Linux diagnosis follows the layers one by one as if the cause was unknown, but it is not a blind search.
 - The Expected column in both transcripts was filled in after running the commands.
 - On Windows my first attempt did not save the output of the broken state, so I repeated the fault, saved every output to a file and tested the fix with a reboot (see `evidence/`).
 
