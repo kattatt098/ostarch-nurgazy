@@ -1,0 +1,2 @@
+[31;1mWrite-Error: [31;1mInput file not found: ./input/no-such-file.csv[0m
+exit code: 1

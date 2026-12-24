@@ -1,0 +1,44 @@
+**********************
+PowerShell transcript start
+Start time: 20261218215318
+Username: DESKTOP-UPCBOTF\saleemsald
+RunAs User: DESKTOP-UPCBOTF\saleemsald
+Configuration Name: 
+Machine: DESKTOP-UPCBOTF (Microsoft Windows NT 10.0.19045.0)
+Host Application: C:\Program Files\WindowsApps\Microsoft.PowerShell_7.7.1.0_x64__8wekyb3d8bbwe\pwsh.exe
+Process ID: 3080
+PSVersion: 7.7.1
+PSEdition: Core
+GitCommitId: 7.7.1
+OS: Microsoft Windows 10.0.19045
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is .\evidence\run-on-another-machine.txt
+PS C:\Users\saleemsald\Desktop\ticket4-hr-csv\ticket4-hr-csv> $env:COMPUTERNAME
+DESKTOP-UPCBOTF
+PS C:\Users\saleemsald\Desktop\ticket4-hr-csv\ticket4-hr-csv> $PSVersionTable.PSVersion
+
+Major  Minor  Patch  PreReleaseLabel BuildLabel
+-----  -----  -----  --------------- ----------
+7      7      1
+
+PS C:\Users\saleemsald\Desktop\ticket4-hr-csv\ticket4-hr-csv> .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\output-partner
+
+=== Staff report summary ===
+Input file:          C:\Users\saleemsald\Desktop\ticket4-hr-csv\ticket4-hr-csv\input\staff-raw.csv
+Encoding detected:   Windows-1251 (fallback)
+Rows in:             25
+Duplicates removed:  0
+Rows flagged:        0
+Rows in clean file:  25
+Written:             C:\Users\saleemsald\Desktop\ticket4-hr-csv\ticket4-hr-csv\output-partner\staff-clean.csv
+Written:             C:\Users\saleemsald\Desktop\ticket4-hr-csv\ticket4-hr-csv\output-partner\staff-report.html
+PS C:\Users\saleemsald\Desktop\ticket4-hr-csv\ticket4-hr-csv> Stop-Transcript
+**********************
+PowerShell transcript end
+End time: 20261218215346
+**********************

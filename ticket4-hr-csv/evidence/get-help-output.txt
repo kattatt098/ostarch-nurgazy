@@ -1,0 +1,70 @@
+
+NAME
+    /Users/nurgazyerkezan/Desktop/ostarch-nurgazy/tickets/ticket4-hr-csv/Build-
+    StaffReport.ps1
+    
+SYNOPSIS
+    Cleans the HR staff export and builds a report by department.
+    
+    
+SYNTAX
+    /Users/nurgazyerkezan/Desktop/ostarch-nurgazy/tickets/ticket4-hr-csv/Build-
+    StaffReport.ps1 [-InputPath] <String> [-OutputDir] <String> [<CommonParamet
+    ers>]
+    
+    
+DESCRIPTION
+    Removes duplicates by email, normalises department names and dates,
+    flags records with empty required fields.
+    Detects the encoding (UTF-8, otherwise Windows-1251) and repairs Kazakh
+    letters that the export stored in place of other Cyrillic characters.
+    Rows that cannot be repaired are kept in staff-clean.csv with
+    Status = FLAGGED and are counted in the console summary.
+    
+
+PARAMETERS
+    -InputPath <String>
+        Path to the source CSV.
+        
+        Required?                    true
+        Position?                    1
+        Default value                
+        Accept pipeline input?       false
+        Aliases                      
+        Accept wildcard characters?  false
+        
+    -OutputDir <String>
+        Directory for staff-clean.csv and staff-report.html.
+        
+        Required?                    true
+        Position?                    2
+        Default value                
+        Accept pipeline input?       false
+        Aliases                      
+        Accept wildcard characters?  false
+        
+    <CommonParameters>
+        This cmdlet supports the common parameters: Verbose, Debug,
+        ErrorAction, ErrorVariable, WarningAction, WarningVariable,
+        OutBuffer, PipelineVariable, and OutVariable. For more information, see
+        about_CommonParameters (https://go.microsoft.com/fwlink/?LinkID=113216)
+    . 
+    
+INPUTS
+    
+OUTPUTS
+    
+    -------------------------- EXAMPLE 1 --------------------------
+    
+    PS > .\Build-StaffReport.ps1 -InputPath .\input\staff-raw.csv -OutputDir .\
+    output
+    
+    
+    
+    
+    
+    
+    
+RELATED LINKS
+
+
