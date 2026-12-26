@@ -1,0 +1,69 @@
+Script started on 2026-12-24 16:28:05+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="80" LINES="24"]
+[?2004h]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh[27m./scripts/tool.sh
+[?2004l1) disk
+2) users
+3) check
+4) newuser
+Choice: 1
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              196M 1008K  195M   1% /run
+efivarfs                            56K  3,5K   53K   7% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv   11G  5,4G  4,8G  54% /
+tmpfs                              980M     0  980M   0% /dev/shm
+tmpfs                              5,0M     0  5,0M   0% /run/lock
+/dev/vda2                          2,0G  199M  1,6G  11% /boot
+/dev/vda1                          1,1G  6,4M  1,1G   1% /boot/efi
+tmpfs                              196M   12K  196M   1% /run/user/1000
+[?2004h]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh disk[27m
+[7m./scripts/tool.sh users[27m
+[7m./scripts/tool.sh check erkezhan[27m[A[A]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ ./scripts/tool.sh disk
+./scripts/tool.sh users
+./scripts/tool.sh check erkezhan
+[?2004lFilesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              196M 1008K  195M   1% /run
+efivarfs                            56K  3,5K   53K   7% /sys/firmware/efi/efivars
+/dev/mapper/ubuntu--vg-ubuntu--lv   11G  5,4G  4,8G  54% /
+tmpfs                              980M     0  980M   0% /dev/shm
+tmpfs                              5,0M     0  5,0M   0% /run/lock
+/dev/vda2                          2,0G  199M  1,6G  11% /boot
+/dev/vda1                          1,1G  6,4M  1,1G   1% /boot/efi
+tmpfs                              196M   12K  196M   1% /run/user/1000
+erkezhan tty1         2026-12-24 16:07
+erkezhan pts/0        2026-12-24 16:22 (192.168.65.1)
+uid=1000(erkezhan) gid=1000(erkezhan) groups=1000(erkezhan),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),101(lxd)
+drwxr-x--- 9 erkezhan erkezhan 4096 дек 24 16:22 /home/erkezhan
+[?2004h]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh -h[27m
+[7m./scripts/tool.sh dsk[27m
+[7m./scripts/tool.sh check[27m
+[7m./scripts/tool.sh check 1x[27m[A[A[A]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ ./scripts/tool.sh -h
+./scripts/tool.sh dsk
+./scripts/tool.sh check
+./scripts/tool.sh check 1x
+[?2004lusage: tool.sh [disk | users | check NAME | newuser NAME | -h]
+tool.sh: 'dsk' is not an entry. Use disk, users, check or newuser.
+usage: tool.sh [disk | users | check NAME | newuser NAME | -h]
+tool.sh: give a user name, for example: tool.sh check dabenova
+usage: tool.sh [disk | users | check NAME | newuser NAME | -h]
+tool.sh: user name must be 3-16 lowercase letters or digits, got '1x'
+usage: tool.sh [disk | users | check NAME | newuser NAME | -h]
+[?2004h]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check dabenova[27m./scripts/tool.sh check dabenova
+[?2004ltool.sh: account 'dabenova' does not exist
+[?2004h]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ [7msudo ./scripts/tool.sh newuser dabe[27m[7mn[27m[7mova[27m[A]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ sudo ./scripts/tool.sh newuser dabenovaё[K
+[?2004l[sudo] password for erkezhan: 
+Sorry, try again.
+[sudo] password for erkezhan: 
+New password: 
+Retype new password: 
+passwd: password updated successfully
+tool.sh: account 'dabenova' created
+[?2004h]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ [7m./scripts/tool.sh check dabenova[27m
+[7msudo ./scripts/tool.sh newuser dabenova[27m
+[7mexit[27m[A[A]0;erkezhan@lab03-ubuntu: ~/lab11-12-onboarding[01;32merkezhan@lab03-ubuntu[00m:[01;34m~/lab11-12-onboarding[00m$ ./scripts/tool.sh check dabenova
+sudo ./scripts/tool.sh newuser dabenova
+exit
+[?2004luid=1001(dabenova) gid=1001(dabenova) groups=1001(dabenova),50(staff)
+drwxr-x--- 2 dabenova dabenova 4096 дек 24 16:29 /home/dabenova
+tool.sh: account 'dabenova' already exists - nothing changed
+exit
+
+Script done on 2026-12-24 16:30:02+00:00 [COMMAND_EXIT_CODE="3"]
